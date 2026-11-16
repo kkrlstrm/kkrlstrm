@@ -2,6 +2,8 @@
 
 ### Platform engineering for GTM engineers.
 
+Independent testing of agent infrastructure (Kirkaldy). Director of GTM Engineering: I build the internal platform my GTM engineers ship on.
+
 I'm Director of GTM Engineering at Tam To Target, a B2B GTM agency. I design and run the
 internal platform a team of GTM engineers builds client systems on: outbound, research,
 signals and content for 38 client companies, mostly in EdTech, K-12, higher education and
@@ -23,6 +25,25 @@ The engineers are the platform's users. It gives them:
 I design the systems and run them. Coding agents write most of the code. The telemetry is how I
 know the result is right.
 
+Independent testing of agent infrastructure, and platform engineering for GTM engineers.
+
+## Kirkaldy: independent tests of agent infrastructure
+
+Kirkaldy is my independent testing practice. It checks whether agent infrastructure keeps the
+guarantees its documentation states: who may approve an action, whether an approval or a
+withdrawal still holds when the action runs, whether an action happens at most once, and what the
+record shows afterwards, including when two organisations' agents act on each other's systems.
+
+Every verdict needs a control that works, a deliberately broken version the test must catch, and a
+run without a valid control that must come out inconclusive. A product is judged only on what it
+claims. Problems go to the vendor privately first. Self-funded, with no product in this area.
+
+- **Method:** Kirkaldy Conformance Properties for Agent Infrastructure,
+  DOI [10.5281/zenodo.23962761](https://doi.org/10.5281/zenodo.23962761)
+- **Test kit:** [kirkaldy-conformance-kit](https://github.com/kkrlstrm/kirkaldy-conformance-kit) (Apache-2.0)
+- **Latest study:** [Poppy 1.0 Operations](https://github.com/kkrlstrm/kirkaldy-conformance-kit/tree/main/studies/poppy-1.0),
+  the Personal Agent Protocol: retries after a lost response, sign-out, the agent-side approval
+  rules, and a map of what the official validator does and doesn't check.
 ---
 
 ## Start here
