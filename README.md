@@ -1,15 +1,12 @@
 # Kai Karlstrom
 
-### Platform engineering for GTM engineers.
+### Systems architecture for go-to-market teams
 
-Independent testing of agent infrastructure (Kirkaldy). Director of GTM Engineering: I build the internal platform my GTM engineers ship on.
+Independent testing of agent infrastructure (Kirkaldy). Director of GTM Engineering at Tam To Target. I design and run the platform our engineers use to build research, outbound, and reporting systems for clients.
 
-I'm Director of GTM Engineering at Tam To Target, a B2B GTM agency. I design and run the
-internal platform a team of GTM engineers builds client systems on: outbound, research,
-signals and content for 38 client companies, mostly in EdTech, K-12, higher education and
-gov-tech (September 2026).
+When an agent acts for a client, my team needs to know whose approval it had, what it did, and whether the result reached the right person. Through Kirkaldy, my independent testing practice, I work on those questions with open-source maintainers.
 
-The engineers are the platform's users. It gives them:
+For Tam to Target the engineers are the platform's users. It gives them:
 
 - a **catalog**: one client slug resolves that client's repo, database, Slack channel, sending
   workspace and task board, generated from a registry, never hand-edited;
