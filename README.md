@@ -75,6 +75,8 @@ claims. Problems go to the vendor privately first. Self-funded, with no product 
   launches per engineer rose to about 19 a month. Headcount and process changed in the same
   months, so these numbers do not show the platform caused the rise. A baseline for the next
   quarter is being taken now.
+- Current load is 8.2 active clients per engineer. The engineers say they can each take more
+  than 10.
   
 -Q3 2026 (July to September), with the same number of GTM engineers throughout:
   - active clients rose from 27 to 37 (+37%);
