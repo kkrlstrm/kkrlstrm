@@ -38,7 +38,12 @@ claims. Problems go to the vendor privately first. Self-funded, with no product 
 - **Method:** Kirkaldy Conformance Properties for Agent Infrastructure,
   DOI [10.5281/zenodo.23962761](https://doi.org/10.5281/zenodo.23962761)
 - **Test kit:** [kirkaldy-conformance-kit](https://github.com/kkrlstrm/kirkaldy-conformance-kit) (Apache-2.0)
+
+### Selected findings and upstream fixes
+
 - **Published security disclosure:** I reported a guardrail enforcement issue in LiteLLM. The maintainers credited me as the reporter and released a fix. [GHSA-hhhc-pw35-9c3m](https://github.com/BerriAI/litellm/security/advisories/GHSA-hhhc-pw35-9c3m)
+- **Cloudflare Agents:** Reported an approval-handling bug in Cloudflare’s Agents guide. The maintainers [merged a fix](https://github.com/cloudflare/agents/pull/3515).
+- **Agent Authorization Envelope (AAE):** Reported a delegation-verification issue. The maintainers credited me in the [v1.7.0 release](https://github.com/MoltyCel/aae-conformance-vectors/releases/tag/v1.7.0).
 - **Latest study:** [Poppy 1.0 Operations](https://github.com/kkrlstrm/kirkaldy-conformance-kit/tree/main/studies/poppy-1.0),
   the Personal Agent Protocol: retries after a lost response, sign-out, the agent-side approval
   rules, and a map of what the official validator does and doesn't check.
