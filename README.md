@@ -38,6 +38,7 @@ claims. Problems go to the vendor privately first. Self-funded, with no product 
 - **Method:** Kirkaldy Conformance Properties for Agent Infrastructure,
   DOI [10.5281/zenodo.23962761](https://doi.org/10.5281/zenodo.23962761)
 - **Test kit:** [kirkaldy-conformance-kit](https://github.com/kkrlstrm/kirkaldy-conformance-kit) (Apache-2.0)
+- **Published security disclosure:** I reported a guardrail enforcement issue in LiteLLM. The maintainers credited me as the reporter and released a fix. [GHSA-hhhc-pw35-9c3m](https://github.com/BerriAI/litellm/security/advisories/GHSA-hhhc-pw35-9c3m)
 - **Latest study:** [Poppy 1.0 Operations](https://github.com/kkrlstrm/kirkaldy-conformance-kit/tree/main/studies/poppy-1.0),
   the Personal Agent Protocol: retries after a lost response, sign-out, the agent-side approval
   rules, and a map of what the official validator does and doesn't check.
