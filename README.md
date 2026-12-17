@@ -1,5 +1,7 @@
 # Kai Karlstrom
 
+[kaikarlstrom.com](https://kaikarlstrom.com) · [Kirkaldy](https://kirkaldy.io) · [LinkedIn](https://www.linkedin.com/in/kaikarlstrom)
+
 ### Systems architecture for go-to-market teams
 
 Independent testing of agent infrastructure (Kirkaldy). Director of GTM Engineering at Tam To Target. I design and run the platform our engineers use to build research, outbound, and reporting systems for clients.
@@ -35,6 +37,7 @@ Every verdict needs a control that works, a deliberately broken version the test
 run without a valid control that must come out inconclusive. A product is judged only on what it
 claims. Problems go to the vendor privately first. Self-funded, with no product in this area.
 
+- **Site:** [kirkaldy.io](https://kirkaldy.io)
 - **Method:** Kirkaldy Conformance Properties for Agent Infrastructure,
   DOI [10.5281/zenodo.23962761](https://doi.org/10.5281/zenodo.23962761)
 - **Test kit:** [kirkaldy-conformance-kit](https://github.com/kkrlstrm/kirkaldy-conformance-kit) (Apache-2.0)
@@ -47,6 +50,7 @@ claims. Problems go to the vendor privately first. Self-funded, with no product 
 - **Latest study:** [Poppy 1.0 Operations](https://github.com/kkrlstrm/kirkaldy-conformance-kit/tree/main/studies/poppy-1.0),
   the Personal Agent Protocol: retries after a lost response, sign-out, the agent-side approval
   rules, and a map of what the official validator does and doesn't check.
+
 ---
 
 ## Start here
@@ -83,17 +87,14 @@ claims. Problems go to the vendor privately first. Self-funded, with no product 
   quarter is being taken now.
 - Current load is 8.2 active clients per engineer. The engineers say they can each take more
   than 10.
-  
--Q3 2026 (July to September), with the same number of GTM engineers throughout:
+- In Q3 2026 (July to September), with the same number of GTM engineers throughout:
   - active clients rose from 27 to 37 (+37%);
   - campaigns sent to clients rose about 60%, from about 20 a week to about 32;
   - on-time delivery held steady: about 70% of campaigns reached the client on or before their
     due date, both before and after the increase;
   - meetings booked per client rose 35% (6.0 a month in Q2 to 8.0 in Q3);
   - the share of emailed leads who sent a human reply rose 32% (1.91% to 2.52%).
-
-  
-runtune was developed against about 238,000 recorded tool calls and model requests. One of its
+- runtune was developed against about 238,000 recorded tool calls and model requests. One of its
   guard rules made failures worse until it was rewritten, and five of its recommendations changed
   once checked against production. The
   [evidence doc](https://github.com/kkrlstrm/runtune/blob/main/docs/EVIDENCE.md) keeps both.
